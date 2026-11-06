@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "run_experiment config v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "seed",
+    "max_new_tokens",
+    "models",
+    "prompts",
+    "repeats",
+    "output"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "max_new_tokens": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      ]
+    },
+    "models": {
+      "type": "array",
+      "minItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "prompts": {
+      "type": "array",
+      "minItems": 30,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "repeats": {
+      "type": "integer",
+      "minimum": 5
+    },
+    "output": {
+      "type": "string",
+      "minLength": 1
+    },
+    "torch_threads": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      ]
+    },
+    "batch_size": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      ]
+    },
+    "dtype": {
+      "oneOf": [
+        {
+          "enum": [
+            "fp32",
+            "bf16",
+            "int8"
+          ]
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "fp32",
+              "bf16",
+              "int8"
+            ]
+          }
+        }
+      ]
+    },
+    "decoding": {
+      "oneOf": [
+        {
+          "enum": [
+            "greedy",
+            "sampling"
+          ]
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "greedy",
+              "sampling"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

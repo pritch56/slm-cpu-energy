@@ -1,0 +1,8 @@
+EleutherAI/pythia-160m: base=2.308e-03 kWh rerun=2.134e-03 kWh
+EleutherAI/pythia-70m: base=1.045e-03 kWh rerun=1.048e-03 kWh
+HuggingFaceTB/SmolLM2-135M: base=3.481e-03 kWh rerun=3.370e-03 kWh
+distilgpt2: base=2.003e-03 kWh rerun=2.017e-03 kWh
+gpt2: base=2.769e-03 kWh rerun=2.769e-03 kWh
+sshleifer/tiny-gpt2: base=2.603e-04 kWh rerun=1.533e-04 kWh
+MISMATCH:
+  sshleifer/tiny-gpt2: energy differs 41.1% (> 10%)

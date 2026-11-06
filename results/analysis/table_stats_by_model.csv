@@ -1,0 +1,4 @@
+model,n_runs,params,mean_energy_kwh,ci95_low_kwh,ci95_high_kwh,mean_energy_per_token_j,ci95_low_per_token_j,ci95_high_per_token_j
+EleutherAI/pythia-70m,5,70426624,6.423641e-06,6.346205e-06,6.498165e-06,7.226596e-01,7.139481e-01,7.310436e-01
+distilgpt2,5,81912576,1.218348e-05,1.192404e-05,1.247807e-05,1.370641e+00,1.341455e+00,1.403783e+00
+sshleifer/tiny-gpt2,5,102714,9.415465e-07,8.922384e-07,9.908546e-07,1.059240e-01,1.003768e-01,1.114711e-01

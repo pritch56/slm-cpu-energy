@@ -1,0 +1,14 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 10,
+  "python": "3.12.10",
+  "packages": {
+    "codecarbon": "2.8.4",
+    "transformers": "4.52.4",
+    "torch": "2.7.1",
+    "pytest": "8.2.0",
+    "flake8": "7.3.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "max_new_tokens": 32,
+  "models": [
+    "sshleifer/tiny-gpt2",
+    "distilgpt2",
+    "EleutherAI/pythia-70m"
+  ],
+  "prompts": [
+    "The capital of France is",
+    "Explain what a CPU does in one sentence:",
+    "Write a haiku about the ocean:",
+    "List three renewable energy sources:",
+    "Translate good morning to Spanish:"
+  ],
+  "output": "results.csv"
+}

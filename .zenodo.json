@@ -1,0 +1,28 @@
+{
+  "title": "Energy and CO2 Cost of Small Language Models on CPUs",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Code, raw results, figures and manuscript for a measurement of the CPU energy use and estimated CO2 emissions of text generation by six small open language models, using CodeCarbon software energy tracking on a single desktop CPU.</p>",
+  "creators": [
+    {
+      "name": "Pritchard, Ben"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "energy consumption",
+    "carbon emissions",
+    "small language models",
+    "CPU inference",
+    "CodeCarbon"
+  ],
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pritch56/slm-cpu-energy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

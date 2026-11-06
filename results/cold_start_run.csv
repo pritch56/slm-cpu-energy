@@ -1,0 +1,16 @@
+model,prompt_index,prompt,seed,duration_s,energy_kwh,emissions_kg,output_chars
+sshleifer/tiny-gpt2,3,List three renewable energy sources:,42,0.070016,1.0300629050647352e-06,2.4473161555142536e-07,260
+sshleifer/tiny-gpt2,1,Explain what a CPU does in one sentence:,42,0.06623,9.72903388327305e-07,2.3115114312929608e-07,264
+sshleifer/tiny-gpt2,2,Write a haiku about the ocean:,42,0.068243,9.957841350893874e-07,2.3658735687175246e-07,254
+sshleifer/tiny-gpt2,4,Translate good morning to Spanish:,42,0.061986,9.093856368747875e-07,2.1606002407944388e-07,290
+sshleifer/tiny-gpt2,0,The capital of France is,42,0.062303,9.047995223121121e-07,2.149704137066124e-07,248
+distilgpt2,3,List three renewable energy sources:,42,7.645636,0.00011553488869780557,2.7449818670822927e-05,87
+distilgpt2,1,Explain what a CPU does in one sentence:,42,1.952166,2.9469795642354327e-05,7.001699276871322e-06,72
+distilgpt2,2,Write a haiku about the ocean:,42,0.834034,1.2570009086065864e-05,2.9864958887493023e-06,62
+distilgpt2,4,Translate good morning to Spanish:,42,0.806623,1.2163726398930957e-05,2.8899675913956073e-06,66
+distilgpt2,0,The capital of France is,42,0.783879,1.1822820834049727e-05,2.8089721791410404e-06,186
+EleutherAI/pythia-70m,3,List three renewable energy sources:,42,0.443247,6.662086588796268e-06,1.5828384905455165e-06,171
+EleutherAI/pythia-70m,1,Explain what a CPU does in one sentence:,42,0.431299,6.492312358010845e-06,1.5425020008274386e-06,134
+EleutherAI/pythia-70m,2,Write a haiku about the ocean:,42,0.42304,6.356332740589297e-06,1.5101947395038705e-06,133
+EleutherAI/pythia-70m,4,Translate good morning to Spanish:,42,0.428476,6.448549514333489e-06,1.5321044305609792e-06,166
+EleutherAI/pythia-70m,0,The capital of France is,42,0.43679,6.5747577325087285e-06,1.5620901149090162e-06,172

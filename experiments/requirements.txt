@@ -1,0 +1,10 @@
+# Pinned for reproducibility. CPU-only, free, no API keys.
+codecarbon==2.8.4
+transformers==4.52.4
+torch==2.7.1
+psutil==6.0.0
+pytest==8.2.0
+flake8==7.3.0
+matplotlib==3.10.8
+pypdf==6.21.2
+jsonschema==4.23.0
