@@ -1,0 +1,174 @@
+﻿2026-11-09 13:51:39 START sleep disabled for this run (execution state set); config=experiments\config_phase3.json
+2026-11-09 13:51:39 RUN python record_env.py results\phase3\environment.json
+2026-11-09 13:51:39   Wrote results\phase3\environment.json
+2026-11-09 13:51:39 EXIT record_env.py code=0
+2026-11-09 13:51:39 RUN python measure_idle.py --duration 600 --output results\phase3\idle_baseline.csv
+2026-11-09 13:51:41   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\codecarbon\core\gpu.py:4: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-09 13:51:41     import pynvml
+2026-11-09 13:51:41   [codecarbon INFO @ 13:51:41] offline tracker init
+2026-11-09 14:01:42   Idle 600.0 s, 54.42 W -> results\phase3\idle_baseline.csv
+2026-11-09 14:01:43 EXIT measure_idle.py code=0
+2026-11-09 14:01:43 ATTEMPT 1 of 21
+2026-11-09 14:01:43 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:01:43   Traceback (most recent call last):
+2026-11-09 14:01:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:01:43       main()
+2026-11-09 14:01:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:01:43       cfg = load_config(args.config)
+2026-11-09 14:01:43             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:01:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:01:43       with open(path, encoding="utf-8") as f:
+2026-11-09 14:01:43            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:01:43   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:01:43 EXIT run_experiment.py code=1
+2026-11-09 14:01:43 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:02:13 ATTEMPT 2 of 21
+2026-11-09 14:02:13 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:02:13   Traceback (most recent call last):
+2026-11-09 14:02:13     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:02:13       main()
+2026-11-09 14:02:13     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:02:13       cfg = load_config(args.config)
+2026-11-09 14:02:13             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:02:13     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:02:13       with open(path, encoding="utf-8") as f:
+2026-11-09 14:02:13            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:02:13   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:02:13 EXIT run_experiment.py code=1
+2026-11-09 14:02:13 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:02:43 ATTEMPT 3 of 21
+2026-11-09 14:02:43 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:02:43   Traceback (most recent call last):
+2026-11-09 14:02:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:02:43       main()
+2026-11-09 14:02:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:02:43       cfg = load_config(args.config)
+2026-11-09 14:02:43             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:02:43     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:02:43       with open(path, encoding="utf-8") as f:
+2026-11-09 14:02:43            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:02:43   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:02:43 EXIT run_experiment.py code=1
+2026-11-09 14:02:43 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:03:13 ATTEMPT 4 of 21
+2026-11-09 14:03:13 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:03:14   Traceback (most recent call last):
+2026-11-09 14:03:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:03:14       main()
+2026-11-09 14:03:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:03:14       cfg = load_config(args.config)
+2026-11-09 14:03:14             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:03:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:03:14       with open(path, encoding="utf-8") as f:
+2026-11-09 14:03:14            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:03:14   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:03:14 EXIT run_experiment.py code=1
+2026-11-09 14:03:14 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:03:44 ATTEMPT 5 of 21
+2026-11-09 14:03:44 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:03:44   Traceback (most recent call last):
+2026-11-09 14:03:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:03:44       main()
+2026-11-09 14:03:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:03:44       cfg = load_config(args.config)
+2026-11-09 14:03:44             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:03:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:03:44       with open(path, encoding="utf-8") as f:
+2026-11-09 14:03:44            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:03:44   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:03:44 EXIT run_experiment.py code=1
+2026-11-09 14:03:44 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:04:14 ATTEMPT 6 of 21
+2026-11-09 14:04:14 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:04:14   Traceback (most recent call last):
+2026-11-09 14:04:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:04:14       main()
+2026-11-09 14:04:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:04:14       cfg = load_config(args.config)
+2026-11-09 14:04:14             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:04:14     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:04:14       with open(path, encoding="utf-8") as f:
+2026-11-09 14:04:14            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:04:14   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:04:14 EXIT run_experiment.py code=1
+2026-11-09 14:04:14 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:04:44 ATTEMPT 7 of 21
+2026-11-09 14:04:44 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:04:44   Traceback (most recent call last):
+2026-11-09 14:04:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:04:44       main()
+2026-11-09 14:04:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:04:44       cfg = load_config(args.config)
+2026-11-09 14:04:44             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:04:44     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:04:44       with open(path, encoding="utf-8") as f:
+2026-11-09 14:04:44            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:04:44   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:04:44 EXIT run_experiment.py code=1
+2026-11-09 14:04:44 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:05:14 ATTEMPT 8 of 21
+2026-11-09 14:05:14 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:05:15   Traceback (most recent call last):
+2026-11-09 14:05:15     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:05:15       main()
+2026-11-09 14:05:15     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:05:15       cfg = load_config(args.config)
+2026-11-09 14:05:15             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:05:15     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:05:15       with open(path, encoding="utf-8") as f:
+2026-11-09 14:05:15            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:05:15   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:05:15 EXIT run_experiment.py code=1
+2026-11-09 14:05:15 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:05:45 ATTEMPT 9 of 21
+2026-11-09 14:05:45 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:05:45   Traceback (most recent call last):
+2026-11-09 14:05:45     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 305, in <module>
+2026-11-09 14:05:45       main()
+2026-11-09 14:05:45     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 285, in main
+2026-11-09 14:05:45       cfg = load_config(args.config)
+2026-11-09 14:05:45             ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:05:45     File "C:\agentflow\agentflow\workspace\experiments\run_experiment.py", line 49, in load_config
+2026-11-09 14:05:45       with open(path, encoding="utf-8") as f:
+2026-11-09 14:05:45            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-09 14:05:45   FileNotFoundError: [Errno 2] No such file or directory: 'experiments\\config_phase3.json'
+2026-11-09 14:05:45 EXIT run_experiment.py code=1
+2026-11-09 14:05:45 CRASH code=1; restarting with --resume in 30 s
+2026-11-09 14:06:15 ATTEMPT 10 of 21
+2026-11-09 14:06:15 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-09 14:06:16   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-09 14:06:16     import pynvml  # type: ignore[import]
+2026-11-09 14:06:24   2026-11-09 14:06:24.326781: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-09 14:06:28   2026-11-09 14:06:28.425789: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-09 14:06:37   [codecarbon INFO @ 14:06:37] offline tracker init
+2026-11-10 07:00:10 START sleep disabled for this run (execution state set); config=experiments\config_phase3.json
+2026-11-10 07:00:10 RUN python record_env.py results\phase3\environment.json
+2026-11-10 07:00:10   Wrote results\phase3\environment.json
+2026-11-10 07:00:10 EXIT record_env.py code=0
+2026-11-10 07:00:10 RUN python measure_idle.py --duration 600 --output results\phase3\idle_baseline.csv
+2026-11-10 07:00:12   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\codecarbon\core\gpu.py:4: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-10 07:00:12     import pynvml
+2026-11-10 07:00:12   [codecarbon INFO @ 07:00:12] offline tracker init
+2026-11-10 07:10:14   Idle 600.0 s, 54.42 W -> results\phase3\idle_baseline.csv
+2026-11-10 07:10:14 EXIT measure_idle.py code=0
+2026-11-10 07:10:14 ATTEMPT 1 of 21
+2026-11-10 07:10:14 RUN python run_experiment.py --config experiments\config_phase3.json --resume
+2026-11-10 07:10:15   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-10 07:10:15     import pynvml  # type: ignore[import]
+2026-11-10 07:10:22   2026-11-10 07:10:22.710006: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-10 07:10:25   2026-11-10 07:10:25.904001: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-10 07:10:34   System.Management.Automation.RemoteException
+2026-11-10 07:10:39   Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+2026-11-10 07:10:40   Loading checkpoint shards:  50%|#####     | 1/2 [00:05<00:05,  5.43s/it]
+2026-11-10 07:10:40   Loading checkpoint shards: 100%|##########| 2/2 [00:06<00:00,  2.61s/it]
+2026-11-10 07:10:40   Loading checkpoint shards: 100%|##########| 2/2 [00:06<00:00,  3.04s/it]
+2026-11-10 07:10:40   [codecarbon INFO @ 07:10:40] offline tracker init
+2026-11-10 14:22:07   System.Management.Automation.RemoteException
+2026-11-10 14:22:11   Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+2026-11-10 14:22:14   Loading checkpoint shards:  50%|#####     | 1/2 [00:04<00:04,  4.87s/it]
+2026-11-10 14:22:14   Loading checkpoint shards: 100%|##########| 2/2 [00:07<00:00,  3.65s/it]
+2026-11-10 14:22:14   Loading checkpoint shards: 100%|##########| 2/2 [00:07<00:00,  3.83s/it]
+2026-11-10 16:51:05   Wrote 2400 rows to results/phase3/results_phase3.csv (12000 rows already complete)
+2026-11-10 16:51:08 EXIT run_experiment.py code=0
+2026-11-10 16:51:08 DONE run complete
+2026-11-10 16:51:08 STOP execution state restored

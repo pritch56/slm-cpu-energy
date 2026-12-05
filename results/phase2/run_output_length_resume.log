@@ -1,0 +1,175 @@
+<HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+2026-11-09 12:53:58.787017: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-09 12:54:13.771178: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[codecarbon INFO @ 12:54:39] offline tracker init
+[codecarbon ERROR @ 12:54:39] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:54:39] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:54:51] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:54:51] offline tracker init
+[codecarbon ERROR @ 12:54:51] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:54:51] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:55:04] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:55:04] offline tracker init
+[codecarbon ERROR @ 12:55:04] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:55:04] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:55:16] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:55:16] offline tracker init
+[codecarbon ERROR @ 12:55:16] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:55:16] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:55:29] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:55:29] offline tracker init
+[codecarbon ERROR @ 12:55:29] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:55:29] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:55:41] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:55:41] offline tracker init
+[codecarbon ERROR @ 12:55:41] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:55:41] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:55:54] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:55:54] offline tracker init
+[codecarbon ERROR @ 12:55:54] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:55:54] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:56:06] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:56:06] offline tracker init
+[codecarbon ERROR @ 12:56:06] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:56:06] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:56:19] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:56:19] offline tracker init
+[codecarbon ERROR @ 12:56:19] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:56:19] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:56:31] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:56:31] offline tracker init
+[codecarbon ERROR @ 12:56:31] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:56:31] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:56:44] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:56:44] offline tracker init
+[codecarbon ERROR @ 12:56:44] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:56:44] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:56:57] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:56:57] offline tracker init
+[codecarbon ERROR @ 12:56:57] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:56:57] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:57:09] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:57:09] offline tracker init
+[codecarbon ERROR @ 12:57:09] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:57:09] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:57:22] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:57:22] offline tracker init
+[codecarbon ERROR @ 12:57:22] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:57:22] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:57:34] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:57:34] offline tracker init
+[codecarbon ERROR @ 12:57:34] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:57:34] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:57:46] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:57:46] offline tracker init
+[codecarbon ERROR @ 12:57:46] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:57:46] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:57:59] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:57:59] offline tracker init
+[codecarbon ERROR @ 12:57:59] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:57:59] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:58:11] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:58:11] offline tracker init
+[codecarbon ERROR @ 12:58:11] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:58:11] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:58:24] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:58:24] offline tracker init
+[codecarbon ERROR @ 12:58:24] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:58:24] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:58:36] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:58:36] offline tracker init
+[codecarbon ERROR @ 12:58:36] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:58:36] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:58:49] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:58:49] offline tracker init
+[codecarbon ERROR @ 12:58:49] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:58:49] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:59:01] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:59:01] offline tracker init
+[codecarbon ERROR @ 12:59:01] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:59:01] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:59:14] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:59:14] offline tracker init
+[codecarbon ERROR @ 12:59:14] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:59:14] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:59:26] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:59:26] offline tracker init
+[codecarbon ERROR @ 12:59:26] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:59:26] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:59:39] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:59:39] offline tracker init
+[codecarbon ERROR @ 12:59:39] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:59:39] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 12:59:51] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 12:59:51] offline tracker init
+[codecarbon ERROR @ 12:59:51] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 12:59:51] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:00:04] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:00:04] offline tracker init
+[codecarbon ERROR @ 13:00:04] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:00:04] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:00:16] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:00:16] offline tracker init
+[codecarbon ERROR @ 13:00:16] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:00:16] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:00:28] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:00:28] offline tracker init
+[codecarbon ERROR @ 13:00:28] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:00:28] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:00:41] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:00:41] offline tracker init
+[codecarbon ERROR @ 13:00:41] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:00:41] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:00:53] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:00:53] offline tracker init
+[codecarbon ERROR @ 13:00:53] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:00:53] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:01:06] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:01:06] offline tracker init
+[codecarbon ERROR @ 13:01:06] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:01:06] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:01:18] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:01:18] offline tracker init
+[codecarbon ERROR @ 13:01:18] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:01:18] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:01:31] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:01:31] offline tracker init
+[codecarbon ERROR @ 13:01:31] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:01:31] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:01:43] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:01:43] offline tracker init
+[codecarbon ERROR @ 13:01:43] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:01:43] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:01:56] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:01:56] offline tracker init
+[codecarbon ERROR @ 13:01:56] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:01:56] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:02:08] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:02:08] offline tracker init
+[codecarbon ERROR @ 13:02:08] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:02:08] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:02:21] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:02:21] offline tracker init
+[codecarbon ERROR @ 13:02:21] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:02:21] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:02:34] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:02:34] offline tracker init
+[codecarbon ERROR @ 13:02:34] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:02:34] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:02:46] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:02:46] offline tracker init
+[codecarbon ERROR @ 13:02:46] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:02:46] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:02:59] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:02:59] offline tracker init
+[codecarbon ERROR @ 13:02:59] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:02:59] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:03:11] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:03:11] offline tracker init
+[codecarbon ERROR @ 13:03:11] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:03:11] Another instance of codecarbon is already running. Exiting.
+[codecarbon WARNING @ 13:03:24] Another instance of codecarbon is already running. Exiting.
+[codecarbon INFO @ 13:03:24] offline tracker init
+[codecarbon ERROR @ 13:03:24] Error: Another instance of codecarbon is probably running as we find `<HOME>\AppData\Local\Temp\.codecarbon.lock`. Turn off the other instance to be able to run this one or use `allow_multiple_runs` or delete the file. Exiting.
+[codecarbon WARNING @ 13:03:24] Another instance of codecarbon is already running. Exiting.

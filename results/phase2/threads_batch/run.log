@@ -1,0 +1,21 @@
+﻿2026-11-21 10:34:17 START sleep disabled for this run (execution state set); config=experiments\config_phase2_threads_batch.json
+2026-11-21 10:34:17 RUN python record_env.py results\phase2\threads_batch\environment.json
+2026-11-21 10:34:17   Wrote results\phase2\threads_batch\environment.json
+2026-11-21 10:34:17 EXIT record_env.py code=0
+2026-11-21 10:34:17 RUN python measure_idle.py --duration 600 --output results\phase2\threads_batch\idle_baseline.csv
+2026-11-21 10:34:20   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\codecarbon\core\gpu.py:4: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-21 10:34:20     import pynvml
+2026-11-21 10:34:20   [codecarbon INFO @ 10:34:20] offline tracker init
+2026-11-21 10:44:22   Idle 600.0 s, 54.42 W -> results\phase2\threads_batch\idle_baseline.csv
+2026-11-21 10:44:22 EXIT measure_idle.py code=0
+2026-11-21 10:44:22 ATTEMPT 1 of 21
+2026-11-21 10:44:22 RUN python run_experiment.py --config experiments\config_phase2_threads_batch.json --resume
+2026-11-21 10:44:23   <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+2026-11-21 10:44:23     import pynvml  # type: ignore[import]
+2026-11-21 10:44:30   2026-11-21 10:44:30.682107: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-21 10:44:33   2026-11-21 10:44:33.736440: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-21 10:44:41   [codecarbon INFO @ 10:44:41] offline tracker init
+2026-11-21 14:49:39   Wrote 5400 rows to results/phase2/results_threads_batch.csv (0 cells already complete)
+2026-11-21 14:49:41 EXIT run_experiment.py code=0
+2026-11-21 14:49:41 DONE run complete
+2026-11-21 14:49:41 STOP execution state restored

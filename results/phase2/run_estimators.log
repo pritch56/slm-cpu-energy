@@ -1,0 +1,26 @@
+﻿python : <HOME>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-pac
+kages\Python312\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please 
+install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the 
+package that installed pynvml for you.
+At line:1 char:349
++ ... \workspace; python scripts/run_phase2_estimators.py *> results\phase2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<HOME>...pynvml for you.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  import pynvml  # type: ignore[import]
+2026-11-06 17:43:32.435029: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly 
+different numerical results due to floating-point round-off errors from different computation orders. To turn them 
+off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-06 17:43:35.919002: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly 
+different numerical results due to floating-point round-off errors from different computation orders. To turn them 
+off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[codecarbon INFO @ 17:43:46] offline tracker init
+warm rows: 900
+cold sshleifer/tiny-gpt2: 30 rows
+cold distilgpt2: 30 rows
+cold gpt2: 30 rows
+cold EleutherAI/pythia-70m: 30 rows
+cold EleutherAI/pythia-160m: 30 rows
+cold HuggingFaceTB/SmolLM2-135M: 30 rows
+Wrote 1080 rows to C:\agentflow\agentflow\workspace\results\phase2\results_estimators.csv

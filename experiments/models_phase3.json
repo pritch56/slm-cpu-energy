@@ -1,0 +1,244 @@
+{
+  "models": [
+    {
+      "model": "sshleifer/tiny-gpt2",
+      "family": "gpt2",
+      "params_b": 0.002,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "openai-community/gpt2",
+      "family": "gpt2",
+      "params_b": 0.124,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "openai-community/gpt2-medium",
+      "family": "gpt2",
+      "params_b": 0.355,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "openai-community/gpt2-large",
+      "family": "gpt2",
+      "params_b": 0.774,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "openai-community/gpt2-xl",
+      "family": "gpt2",
+      "params_b": 1.5,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-70m",
+      "family": "pythia",
+      "params_b": 0.07,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-160m",
+      "family": "pythia",
+      "params_b": 0.16,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-410m",
+      "family": "pythia",
+      "params_b": 0.41,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-1b",
+      "family": "pythia",
+      "params_b": 1.0,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-1.4b",
+      "family": "pythia",
+      "params_b": 1.4,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-2.8b",
+      "family": "pythia",
+      "params_b": 2.8,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "EleutherAI/pythia-6.9b",
+      "family": "pythia",
+      "params_b": 6.9,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "bf16"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "family": "smollm2",
+      "params_b": 0.135,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-360M",
+      "family": "smollm2",
+      "params_b": 0.36,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "family": "smollm2",
+      "params_b": 1.7,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B",
+      "family": "qwen2.5",
+      "params_b": 0.5,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B",
+      "family": "qwen2.5",
+      "params_b": 1.5,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B",
+      "family": "qwen2.5",
+      "params_b": 3.0,
+      "licence": "Qwen-Research",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B",
+      "family": "qwen2.5",
+      "params_b": 7.0,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "bf16"
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B",
+      "family": "llama-3.2",
+      "params_b": 1.0,
+      "licence": "Llama-3.2-Community",
+      "gated": true,
+      "precision": "fp32"
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B",
+      "family": "llama-3.2",
+      "params_b": 3.0,
+      "licence": "Llama-3.2-Community",
+      "gated": true,
+      "precision": "fp32"
+    },
+    {
+      "model": "facebook/opt-125m",
+      "family": "opt",
+      "params_b": 0.125,
+      "licence": "OPT-License",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "facebook/opt-350m",
+      "family": "opt",
+      "params_b": 0.35,
+      "licence": "OPT-License",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "facebook/opt-1.3b",
+      "family": "opt",
+      "params_b": 1.3,
+      "licence": "OPT-License",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "facebook/opt-2.7b",
+      "family": "opt",
+      "params_b": 2.7,
+      "licence": "OPT-License",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "family": "opt",
+      "params_b": 6.7,
+      "licence": "OPT-License",
+      "gated": false,
+      "precision": "bf16"
+    },
+    {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "family": "tinyllama",
+      "params_b": 1.1,
+      "licence": "Apache-2.0",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "microsoft/phi-1_5",
+      "family": "phi",
+      "params_b": 1.3,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "microsoft/phi-2",
+      "family": "phi",
+      "params_b": 2.7,
+      "licence": "MIT",
+      "gated": false,
+      "precision": "fp32"
+    },
+    {
+      "model": "google/gemma-2-2b",
+      "family": "gemma-2",
+      "params_b": 2.6,
+      "licence": "Gemma",
+      "gated": true,
+      "precision": "fp32"
+    }
+  ]
+}

@@ -8,11 +8,12 @@ model runs every prompt that many times, with a fresh seed-determined prompt
 order per repeat, and rows gain a "repeat" column. v2 configs may also give
 sweep axes (max_new_tokens, torch_threads, batch_size, dtype, decoding) as
 lists; they expand into a grid of cells, each axis becomes a CSV column, and
---resume skips cells already complete in the output CSV. Older configs behave
-exactly as before.
+--resume skips rows already in the output CSV (any config). Rows are appended
+and flushed one at a time, and each model is unloaded before the next loads.
 """
 import argparse
 import csv
+import gc
 import itertools
 import json
 import random
@@ -35,6 +36,7 @@ AXIS_DEFAULTS = {"torch_threads": None, "batch_size": 1,
                  "dtype": "fp32", "decoding": "greedy"}
 REQUIRED_KEYS = ("seed", "max_new_tokens", "models", "prompts", "output")
 SCHEMA_V2 = Path(__file__).resolve().parent / "config_v2.schema.json"
+SCHEMA_SWEEP = Path(__file__).resolve().parent / "config_sweep.schema.json"
 
 
 class Generation(NamedTuple):
@@ -62,9 +64,14 @@ def load_config(path):
 
 
 def validate_v2(cfg):
-    """Validate a v2 config against config_v2.schema.json."""
+    """Validate a v2 config against config_v2.schema.json.
+
+    Configs with a ``sweep_profile`` key use config_sweep.schema.json instead
+    (same rules, but at least 3 models).
+    """
     import jsonschema
-    with open(SCHEMA_V2, encoding="utf-8") as f:
+    schema_path = SCHEMA_SWEEP if "sweep_profile" in cfg else SCHEMA_V2
+    with open(schema_path, encoding="utf-8") as f:
         schema = json.load(f)
     try:
         jsonschema.validate(cfg, schema)
@@ -114,6 +121,25 @@ def completed_cells(path, rows_per_cell):
             key = tuple(row.get(k, "") for k in ("model",) + AXES)
             counts[key] = counts.get(key, 0) + 1
     return {k for k, n in counts.items() if n >= rows_per_cell}
+
+
+def row_key(row):
+    """String-normalised identity of one row: (model, prompt, repeat, axes).
+
+    Works on a result row, a CSV row or a candidate dict; missing or None
+    parts become "" so legacy and sweep CSVs compare consistently.
+    """
+    return tuple("" if row.get(k) is None else str(row.get(k))
+                 for k in ("model", "prompt_index", "repeat") + AXES)
+
+
+def completed_rows(path):
+    """Return the row_key of every row already in an existing CSV."""
+    p = Path(path)
+    if not p.exists() or p.stat().st_size == 0:
+        return set()
+    with open(p, newline="", encoding="utf-8") as f:
+        return {row_key(row) for row in csv.DictReader(f)}
 
 
 def order_prompts(prompts, seed):
@@ -170,11 +196,25 @@ def make_generator(model_name, max_new_tokens, seed, torch_threads=None,
             tok.decode(out[0], skip_special_tokens=True),
             int(n_in) * batch_size, int(new_tokens.numel()))
 
+    def unload():
+        """Drop the model so only one is resident at a time."""
+        nonlocal model, tok
+        model = tok = None
+        gc.collect()
+        try:
+            import torch
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+        except ImportError:
+            pass
+
+    generate.unload = unload
     return generate
 
 
 def run(cfg, generator_factory=None, tracker_factory=None,
-        estimator_factory=None, skip_cells=frozenset(), on_cell=None):
+        estimator_factory=None, skip_cells=frozenset(), on_cell=None,
+        skip_rows=frozenset(), on_row=None):
     """Run every model (or sweep grid cell) over the ordered prompts.
 
     Each prompt is measured by CodeCarbon and by the CPU-time x per-core-TDP
@@ -183,8 +223,11 @@ def run(cfg, generator_factory=None, tracker_factory=None,
 
     For sweep configs each cell from expand_grid() is run in turn and rows
     carry the axis columns; cells whose cell_key is in skip_cells are not
-    run. on_cell(rows) is called after each finished cell. Returns the rows
-    produced by this call.
+    run. on_cell(rows) is called after each finished cell. Rows whose
+    row_key is in skip_rows are not run (a cell with nothing left never loads
+    its model); on_row(row) is called as each row is produced. After each cell
+    the generator's optional unload() is called, even on error, so only one
+    model is loaded at a time. Returns the rows produced by this call.
     """
     generator_factory = generator_factory or make_generator
     tracker_factory = tracker_factory or make_tracker
@@ -203,6 +246,18 @@ def run(cfg, generator_factory=None, tracker_factory=None,
         if sweep and cell_key(cell) in skip_cells:
             continue
         model_name = cell["model"]
+        todo = []
+        for repeat in range(repeats or 1):
+            # Repeat 0 keeps the legacy order; later repeats reshuffle.
+            ordered = order_prompts(cfg["prompts"], cfg["seed"] + repeat)
+            for idx, prompt in ordered:
+                ident = dict(cell) if sweep else {"model": model_name}
+                ident["prompt_index"] = idx
+                ident["repeat"] = repeat if repeats else None
+                if row_key(ident) not in skip_rows:
+                    todo.append((repeat, idx, prompt))
+        if not todo:
+            continue
         if sweep:
             generate = generator_factory(
                 model_name, cell["max_new_tokens"], cfg["seed"],
@@ -213,10 +268,8 @@ def run(cfg, generator_factory=None, tracker_factory=None,
             generate = generator_factory(
                 model_name, cell["max_new_tokens"], cfg["seed"])
         cell_rows = []
-        for repeat in range(repeats or 1):
-            # Repeat 0 keeps the legacy order; later repeats reshuffle.
-            ordered = order_prompts(cfg["prompts"], cfg["seed"] + repeat)
-            for idx, prompt in ordered:
+        try:
+            for repeat, idx, prompt in todo:
                 tracker = tracker_factory(f"{model_name}#{idx}")
                 estimator = estimator_factory()
                 start = time.perf_counter()
@@ -250,6 +303,12 @@ def run(cfg, generator_factory=None, tracker_factory=None,
                     for axis in AXES:
                         row[axis] = cell[axis]
                 cell_rows.append(row)
+                if on_row:
+                    on_row(row)
+        finally:
+            unload = getattr(generate, "unload", None)
+            if unload:
+                unload()
         rows.extend(cell_rows)
         if on_cell:
             on_cell(cell_rows)
@@ -279,27 +338,21 @@ def main(argv=None):
     parser.add_argument("--config", default="experiments/config.json")
     parser.add_argument(
         "--resume", action="store_true",
-        help="sweep configs: keep finished cells in the output CSV and run "
-             "only the rest")
+        help="keep finished (model, prompt, repeat) rows in the output CSV "
+             "and run only the rest")
     args = parser.parse_args(argv)
     cfg = load_config(args.config)
-    if is_sweep(cfg):
-        out = Path(cfg["output"])
-        skip = set()
-        if args.resume:
-            skip = completed_cells(out, cfg["repeats"] * len(cfg["prompts"]))
-        elif out.exists():
-            out.unlink()
-        # Append after every cell so an interruption loses at most one cell.
-        rows = run(cfg, skip_cells=skip,
-                   on_cell=lambda r: write_csv(r, out, append=True))
-        print(f"Wrote {len(rows)} rows to {cfg['output']} "
-              f"({len(skip)} cells already complete)")
-        return
-    rows = run(cfg)
-    write_csv(rows, cfg["output"])
-    print(f"Wrote {len(rows)} rows to {cfg['output']}")
-
+    out = Path(cfg["output"])
+    skip = set()
+    if args.resume:
+        skip = completed_rows(out)
+    elif out.exists():
+        out.unlink()
+    # Append and flush every row so an interruption loses at most one row.
+    rows = run(cfg, skip_rows=skip,
+               on_row=lambda r: write_csv([r], out, append=True))
+    print(f"Wrote {len(rows)} rows to {cfg['output']} "
+          f"({len(skip)} rows already complete)")
 
 if __name__ == "__main__":
     main()

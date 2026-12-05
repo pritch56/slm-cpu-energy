@@ -58,8 +58,14 @@ def main(argv=None):
     p.add_argument("base")
     p.add_argument("rerun")
     p.add_argument("--tolerance", type=float, default=DEFAULT_TOLERANCE)
+    p.add_argument("--subset", action="store_true",
+                   help="compare only the models present in the rerun "
+                        "(for reruns of a few models from a larger sweep)")
     a = p.parse_args(argv)
     base, rerun = load(a.base), load(a.rerun)
+    if a.subset:
+        models = {key[0] for key in rerun}
+        base = {k: r for k, r in base.items() if k[0] in models}
     problems = compare(base, rerun, a.tolerance)
     tb, tr = model_totals(base), model_totals(rerun)
     for model in sorted(tb):

@@ -1,18 +1,25 @@
-# Energy and CO2 Cost of Small Language Models on CPUs
+# How Energy and CO2 per Token Scale with Model Size for Small Language Models on a CPU
 
-Code, raw results, figures and manuscript for a CPU energy/CO2 measurement of
-six small open language models (CodeCarbon software energy tracking, fixed
-seed 42, greedy decoding). The paper is `paper/main.pdf`.
+Code, raw results, figures and manuscript for a measurement of how the CPU
+energy use and estimated CO2 emissions per generated token scale with model
+size, across 24 small open language models from 7 families (CodeCarbon
+software energy tracking, fixed seed 42, greedy decoding, fp32). The paper is
+`paper/main.pdf`.
 
 ## Contents
 
-- `paper/` - LaTeX source, bibliography, generated number macros and the PDF.
-- `experiments/` - measurement harness, analysis and configs (`config_v2.json`
-  is the configuration behind the paper).
-- `results/` - raw per-prompt CSVs (`results_v2.csv` is the main run),
-  environment records, idle baseline, tables and figures
-  (`results/analysis_v2/`).
-- `scripts/paper_numbers.py` - regenerates every number quoted in the paper.
+- `paper/` - LaTeX source, bibliography, generated number macros, tables,
+  figures (`paper/generated/`) and the PDF.
+- `experiments/` - measurement harness, analysis and configs.
+  `config_phase3.json` is the 24-model scaling sweep behind the main results;
+  `config_v2.json` is the six-model pilot (appendix) and
+  `config_phase2_*.json` are the inference-settings sweeps (appendix).
+- `results/` - raw per-prompt CSVs and environment records:
+  `results/phase3/results_phase3.csv` is the main scaling run (14,400
+  generations), `results/results_v2.csv` the pilot and `results/phase2/` the
+  settings sweeps, with analysis tables and figures alongside.
+- `scripts/` - regenerate every number quoted in the paper
+  (`phase3_numbers.py`, `paper_numbers.py`, `phase2_numbers.py`).
 
 ## Reproduce the tables, figures and paper numbers
 
@@ -20,13 +27,18 @@ Needs Python 3.12 and `matplotlib==3.10.8` (`pip install matplotlib==3.10.8`).
 From the repository root:
 
 ```
+python experiments/analyze_results.py --scaling
+python scripts/phase3_numbers.py
 python experiments/analyze_results.py results/results_v2.csv results/analysis_v2
 python scripts/paper_numbers.py
+python scripts/phase2_numbers.py
 ```
 
-The first command rebuilds the tables and figures in `results/analysis_v2/`
-from the raw results; the second rebuilds `paper/generated/numbers.tex`.
-Both are deterministic and leave the committed files unchanged.
+The first two rebuild the scaling tables, figures and macros in
+`paper/generated/` from the 24-model run; the next two do the same for the
+pilot (`results/analysis_v2/`); the last regenerates the settings-sweep
+macros from `results/analysis_phase2/`. All are deterministic and leave the
+committed files unchanged.
 
 Rebuild the PDF (needs latexmk and a TeX distribution): `make -C paper pdf`.
 
@@ -34,11 +46,13 @@ Rebuild the PDF (needs latexmk and a TeX distribution): `make -C paper pdf`.
 
 Re-measuring needs the pinned packages in `experiments/requirements.txt`
 (`pip install -r experiments/requirements.txt`), downloads the models from the
-Hugging Face Hub and takes a while. Energy is a CodeCarbon estimate on one
-desktop CPU (AMD Ryzen 5 5500, Windows 11), so re-runs on other hardware will
-give different absolute values; see the paper for the tolerance used.
+Hugging Face Hub and takes a while (the scaling sweep took about 21 hours of
+generation time). Energy is a CodeCarbon estimate on one desktop CPU (AMD
+Ryzen 5 5500, Windows 11), so re-runs on other hardware will give different
+absolute values; see the paper for the tolerance used.
 
 ```
+python experiments/run_experiment.py --config experiments/config_phase3.json
 python experiments/run_experiment.py --config experiments/config_v2.json
 ```
 
@@ -50,4 +64,4 @@ obtained from the Hugging Face Hub under their original licences.
 
 ## Citation
 
-Pritchard, B. Energy and CO2 Cost of Small Language Models on CPUs. Repository: https://github.com/pritch56/slm-cpu-energy
+Pritchard, B. How Energy and CO2 per Token Scale with Model Size for Small Language Models on a CPU. Repository: https://github.com/pritch56/slm-cpu-energy

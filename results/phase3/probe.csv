@@ -1,0 +1,31 @@
+model,family,params_b,precision,status,peak_memory_gb,load_time_s,sec_per_token,output_tokens,reason
+sshleifer/tiny-gpt2,gpt2,0.002,fp32,ok,0.618,6.631,0.0034,32,
+openai-community/gpt2,gpt2,0.124,fp32,ok,1.11,87.815,0.0432,32,
+openai-community/gpt2-medium,gpt2,0.355,fp32,ok,1.988,227.83,0.1058,32,
+openai-community/gpt2-large,gpt2,0.774,fp32,ok,3.57,442.376,0.1804,32,
+openai-community/gpt2-xl,gpt2,1.5,fp32,ok,6.518,1050.708,0.2959,32,
+EleutherAI/pythia-70m,pythia,0.07,fp32,ok,0.914,6.778,0.0179,32,
+EleutherAI/pythia-160m,pythia,0.16,fp32,ok,1.48,6.844,0.0335,32,
+EleutherAI/pythia-410m,pythia,0.41,fp32,ok,2.825,7.663,0.082,32,
+EleutherAI/pythia-1b,pythia,1.0,fp32,ok,5.933,366.674,0.1568,32,
+EleutherAI/pythia-1.4b,pythia,1.4,fp32,ok,8.151,571.861,0.2223,32,
+EleutherAI/pythia-2.8b,pythia,2.8,fp32,ok,15.146,1129.54,0.4553,32,
+EleutherAI/pythia-6.9b,pythia,6.9,bf16,dropped,,,,,"error (exit 3221225477): Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]"
+HuggingFaceTB/SmolLM2-135M,smollm2,0.135,fp32,ok,1.345,7.493,0.0466,32,
+HuggingFaceTB/SmolLM2-360M,smollm2,0.36,fp32,ok,2.62,7.433,0.0869,32,
+HuggingFaceTB/SmolLM2-1.7B,smollm2,1.7,fp32,ok,10.06,515.054,0.2909,32,
+Qwen/Qwen2.5-0.5B,qwen2.5,0.5,fp32,ok,3.365,8.72,0.1073,32,
+Qwen/Qwen2.5-1.5B,qwen2.5,1.5,fp32,ok,9.248,474.663,0.2747,32,
+Qwen/Qwen2.5-3B,qwen2.5,3.0,fp32,ok,14.064,831.805,0.5253,32,
+Qwen/Qwen2.5-7B,qwen2.5,7.0,bf16,dropped,,,,,"error (exit 3221225477): Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]"
+meta-llama/Llama-3.2-1B,llama-3.2,1.0,fp32,dropped,,,,,gated repo: no valid Hugging Face access
+meta-llama/Llama-3.2-3B,llama-3.2,3.0,fp32,dropped,,,,,gated repo: no valid Hugging Face access
+facebook/opt-125m,opt,0.125,fp32,ok,1.337,43.818,0.0336,32,
+facebook/opt-350m,opt,0.35,fp32,ok,2.438,97.05,0.0749,32,
+facebook/opt-1.3b,opt,1.3,fp32,ok,8.332,373.788,0.233,32,
+facebook/opt-2.7b,opt,2.7,fp32,ok,15.876,838.121,0.45,32,
+facebook/opt-6.7b,opt,6.7,bf16,dropped,,,,,"error (exit 3221225477): Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]"
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,tinyllama,1.1,fp32,ok,6.654,295.483,0.1744,32,
+microsoft/phi-1_5,phi,1.3,fp32,ok,8.401,456.695,0.2216,32,
+microsoft/phi-2,phi,2.7,fp32,ok,14.376,806.704,0.4393,32,
+google/gemma-2-2b,gemma-2,2.6,fp32,dropped,,,,,gated repo: no valid Hugging Face access
